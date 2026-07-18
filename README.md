@@ -1,14 +1,20 @@
-# 🚚 Logistics & Supply Chain Optimization using Python
+# 🚚 Logistics & Supply Chain Optimization using Python & Power BI
 
-A Data Analytics internship project focused on analyzing logistics and supply chain operations to identify cost-saving opportunities, improve delivery performance, and optimize vehicle utilization using Python.
+A Data Analytics internship project focused on analyzing logistics and supply chain operations using **Python** for data cleaning and analysis, and **Power BI** for interactive dashboard visualization. The project identifies opportunities to reduce operational costs, improve delivery performance, and optimize vehicle utilization through data-driven insights.
 
 ---
 
 ## 📌 Project Overview
 
-Efficient logistics management is essential for reducing operational costs and improving customer satisfaction. This project analyzes logistics data to evaluate delivery performance, route efficiency, fuel consumption, and vehicle utilization.
+Efficient logistics management is essential for reducing transportation costs, improving delivery performance, and maximizing fleet utilization. This project analyzes logistics data to uncover operational inefficiencies, evaluate delivery trends, and provide actionable business recommendations.
 
-The project includes data cleaning, exploratory data analysis (EDA), feature engineering, business insights, and actionable recommendations for logistics optimization.
+The project includes:
+- Data Cleaning & Preprocessing
+- Feature Engineering
+- Exploratory Data Analysis (EDA)
+- Business Insights
+- Power BI Dashboard Development
+- Business Recommendations
 
 ---
 
@@ -20,13 +26,15 @@ The project includes data cleaning, exploratory data analysis (EDA), feature eng
 - Evaluate route efficiency and transportation costs.
 - Measure vehicle utilization.
 - Study the impact of traffic and weather on deliveries.
-- Generate business insights through data visualization.
-- Provide recommendations to improve logistics operations.
+- Build an interactive Power BI dashboard.
+- Generate business insights through visualization.
+- Provide recommendations to optimize logistics operations.
 
 ---
 
-## 🛠️ Technologies Used
+# 🛠️ Technologies Used
 
+### Programming & Analysis
 - Python
 - Pandas
 - NumPy
@@ -34,10 +42,31 @@ The project includes data cleaning, exploratory data analysis (EDA), feature eng
 - Seaborn
 - Jupyter Notebook
 
+### Data Visualization
+- Microsoft Power BI
+
 ---
 
+# 📂 Project Structure
 
-## 📊 Dataset Information
+```
+Logistics-Supply-Chain-Optimization/
+│
+├── Cleaned_Logistics_Dataset.csv
+├── Logistics_Analysis.ipynb
+├── Logistics_Dashboard.pbix
+├── README.md
+├── requirements.txt
+│
+└── Images/
+    ├── Executive_Dashboard.png
+    ├── Cost_Analysis_Dashboard.png
+    └── Performance_Dashboard.png
+```
+
+---
+
+# 📊 Dataset Information
 
 The dataset contains logistics and delivery-related information, including:
 
@@ -54,14 +83,14 @@ The dataset contains logistics and delivery-related information, including:
 - Traffic Conditions
 - Weather Conditions
 
-**Dataset Size**
+### Dataset Size
 
-- 5,050 Records
-- 26 Features
+- **5,000 Records**
+- **30+ Features**
 
 ---
 
-## 🧹 Data Cleaning
+# 🧹 Data Cleaning
 
 The following preprocessing steps were performed:
 
@@ -70,12 +99,13 @@ The following preprocessing steps were performed:
 - Corrected data types
 - Converted date columns
 - Verified data consistency
+- Prepared data for visualization
 
 ---
 
-## ⚙️ Feature Engineering
+# ⚙️ Feature Engineering
 
-New features created:
+Created the following business metrics:
 
 - Total Cost
 - Delay Minutes
@@ -85,9 +115,9 @@ New features created:
 
 ---
 
-## 📈 Exploratory Data Analysis (EDA)
+# 📈 Exploratory Data Analysis (EDA)
 
-The project includes comprehensive EDA such as:
+Performed comprehensive exploratory analysis including:
 
 - Delivery Status Analysis
 - Vehicle Type Distribution
@@ -109,34 +139,88 @@ The project includes comprehensive EDA such as:
 
 ---
 
-## 📌 Key Business Insights
+# 📊 Power BI Dashboard
 
-- Most deliveries are completed on time.
-- Fuel cost is the largest operational expense.
-- Heavy traffic significantly increases delivery delays.
-- Some delivery routes incur considerably higher operational costs.
-- Vehicle utilization varies across the fleet, indicating opportunities for better resource allocation.
-- Weather conditions affect delivery performance.
-- A small number of customers account for a significant share of deliveries.
+An interactive dashboard was developed in **Microsoft Power BI** to monitor logistics performance and support business decision-making.
+
+### Dashboard Pages
+
+### 📍 Executive Dashboard
+
+Provides an overall business summary including:
+
+- Total Deliveries
+- Total Routes
+- Total Vehicles
+- Total Customers
+- Total Cost
+- Average Delivery Time
+- Average Cost
+- Delivery Status
+- Vehicle Distribution
+- Weather Analysis
+- Traffic Analysis
 
 ---
 
-## 💡 Recommendations
+### 💰 Cost Analysis Dashboard
+
+Focuses on logistics expenses and cost optimization.
+
+Includes:
+
+- Total Fuel Cost
+- Maintenance Cost
+- Labor Cost
+- Cost Breakdown
+- Top Costly Routes
+- Average Cost by City
+
+---
+
+### 🚚 Performance Analysis Dashboard
+
+Measures operational efficiency using KPIs such as:
+
+- Average Delay
+- On-Time Delivery %
+- Vehicle Utilization
+- Average Distance
+- Average Stops
+- Fuel Efficiency
+- Delivery Distance vs Delivery Time
+- Vehicle Utilization by Vehicle Type
+
+---
+
+# 📌 Key Business Insights
+
+- Most deliveries are completed on time.
+- Fuel cost is the highest contributor to logistics expenses.
+- Heavy traffic significantly increases delivery delays.
+- Certain routes generate substantially higher operational costs.
+- Vehicle utilization varies across the fleet, indicating opportunities for optimization.
+- Weather conditions affect delivery performance.
+- A small number of customers contribute to a large share of deliveries.
+
+---
+
+# 💡 Recommendations
 
 - Optimize high-cost delivery routes.
 - Improve vehicle capacity utilization.
 - Implement traffic-aware route planning.
 - Monitor fuel consumption regularly.
-- Schedule preventive vehicle maintenance.
+- Schedule preventive maintenance.
 - Prepare contingency plans for adverse weather.
 - Consolidate nearby deliveries.
-- Monitor logistics KPIs using dashboards.
+- Continuously monitor logistics KPIs using Power BI dashboards.
 
 ---
 
-## 📊 Project Workflow
+# 📈 Project Workflow
 
-```text
+```
 Data Collection
         ↓
 Data Cleaning
@@ -145,9 +229,9 @@ Feature Engineering
         ↓
 Exploratory Data Analysis
         ↓
-Data Visualization
-        ↓
 Business Insights
+        ↓
+Power BI Dashboard
         ↓
 Recommendations
         ↓
@@ -156,7 +240,7 @@ Conclusion
 
 ---
 
-## 📚 Python Libraries
+# 📚 Python Libraries
 
 ```python
 import pandas as pd
@@ -167,63 +251,104 @@ import seaborn as sns
 
 ---
 
-## 🚀 How to Run the Project
+# 🚀 How to Run the Project
 
-1. Clone the repository
+### 1️⃣ Clone the repository
 
 ```bash
 git clone https://github.com/your-username/Logistics-Supply-Chain-Optimization.git
 ```
 
-2. Navigate to the project folder
+### 2️⃣ Navigate to the project directory
 
 ```bash
 cd Logistics-Supply-Chain-Optimization
 ```
 
-3. Install required libraries
+### 3️⃣ Install required libraries
 
 ```bash
 pip install pandas numpy matplotlib seaborn
 ```
 
-4. Open the Jupyter Notebook
+### 4️⃣ Launch Jupyter Notebook
 
 ```bash
 jupyter notebook
 ```
 
-5. Run all notebook cells.
+### 5️⃣ Open the Power BI Dashboard
+
+Open:
+
+```
+Logistics_Dashboard.pbix
+```
+
+using **Microsoft Power BI Desktop**.
 
 ---
 
-## 📈 Future Enhancements
+# 📷 Dashboard Preview
 
-- Build an interactive Power BI dashboard.
-- Integrate real-time GPS and traffic data.
+
+## Executive Dashboard
+
+```
+Images/Executive_Dashboard.png
+```
+
+## Cost Analysis Dashboard
+
+```
+Images/Cost_Analysis_Dashboard.png
+```
+
+## Performance Analysis Dashboard
+
+```
+Images/Performance_Dashboard.png
+```
+
+*(After uploading the images to GitHub, replace these placeholders with Markdown image links.)*
+
+---
+
+# 📈 Future Enhancements
+
+- Integrate real-time GPS tracking.
+- Connect live traffic APIs.
 - Predict delivery delays using Machine Learning.
-- Forecast logistics demand using time-series analysis.
-- Deploy the project as a Streamlit web application.
+- Forecast logistics demand.
+- Build a Streamlit web application.
+- Automate dashboard refresh with Power BI Service.
 
 ---
 
-## 🎓 Internship Information
+# 🎓 Internship Information
 
 **Project Title:** Logistics & Supply Chain Optimization
 
 **Domain:** Data Analytics
 
-**Tools:** Python, Pandas, NumPy, Matplotlib, Seaborn
+**Tools Used:**
+
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Microsoft Power BI
 
 ---
 
-## 👨‍💻 Author
+# 👨‍💻 Author
 
 **Mit Bharvadiya**
 
 B.E. Information Technology Engineering
 
-Passionate about Data Analytics, Python, and Machine Learning.
+Passionate about Data Analytics, Python, SQL, Power BI, and Machine Learning.
 
 ---
 
