@@ -291,27 +291,21 @@ using **Microsoft Power BI Desktop**.
 
 # 📷 Dashboard Preview
 
+## 📍 Executive Dashboard
 
-## Executive Dashboard
+![Executive Dashboard](Images/Executive_Dashboard.png)
 
-```
-Images/Executive_Dashboard.png
-```
+---
 
-## Cost Analysis Dashboard
+## 💰 Cost Analysis Dashboard
 
-```
-Images/Cost_Analysis_Dashboard.png
-```
+![Cost Analysis Dashboard](Images/Cost_Analysis_Dashboard.png)
 
-## Performance Analysis Dashboard
+---
 
-```
-Images/Performance_Dashboard.png
-```
+## 🚚 Performance Analysis Dashboard
 
-*(After uploading the images to GitHub, replace these placeholders with Markdown image links.)*
-
+![Performance Dashboard](Images/Performance_Dashboard.png)
 ---
 
 # 📈 Future Enhancements
